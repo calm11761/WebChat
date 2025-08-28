@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "08MFrQACdI9ArrNOBkF8ZxtqxPcxjkiLPH4n79QYZU4=",
+  "Source": "Chat_App",
+  "BasePath": "_content/Chat_App",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

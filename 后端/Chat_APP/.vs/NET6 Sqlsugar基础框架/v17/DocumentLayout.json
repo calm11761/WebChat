@@ -1,0 +1,839 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\net6 sqlsugar\u57FA\u7840\u6846\u67B6\\controllers\\chatcontroller\\chatroommemberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|solutionrelative:net6 sqlsugar\u57FA\u7840\u6846\u67B6\\controllers\\chatcontroller\\chatroommemberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BA16A0-1F9F-406B-9B2E-033740C7DB41}|Basis_Service\\Basis_Service.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BA16A0-1F9F-406B-9B2E-033740C7DB41}|Basis_Service\\Basis_Service.csproj|solutionrelative:basis_service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_model\\models\\dt_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|solutionrelative:basis_model\\models\\dt_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2F1426-CE7F-45C3-A29E-BAF6DDCBE066}|Basis_IService\\Basis_IService.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_iservice\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2F1426-CE7F-45C3-A29E-BAF6DDCBE066}|Basis_IService\\Basis_IService.csproj|solutionrelative:basis_iservice\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF1944E8-A286-4E92-B0D5-15A17F1622F5}|Basis_DTO\\Basis_DTO.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_dto\\paginationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF1944E8-A286-4E92-B0D5-15A17F1622F5}|Basis_DTO\\Basis_DTO.csproj|solutionrelative:basis_dto\\paginationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\net6 sqlsugar\u57FA\u7840\u6846\u67B6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|solutionrelative:net6 sqlsugar\u57FA\u7840\u6846\u67B6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_ common\\automaticallycreatedatabasesandtables\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|solutionrelative:basis_ common\\automaticallycreatedatabasesandtables\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_ common\\automaticallycreatedatabasesandtables\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|solutionrelative:basis_ common\\automaticallycreatedatabasesandtables\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_ common\\automaticallycreatedatabasesandtables\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|solutionrelative:basis_ common\\automaticallycreatedatabasesandtables\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_ common\\baseservice\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|solutionrelative:basis_ common\\baseservice\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_ common\\baseservice\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|solutionrelative:basis_ common\\baseservice\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_ common\\basisrepository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|solutionrelative:basis_ common\\basisrepository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_ common\\basisrepository\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|solutionrelative:basis_ common\\basisrepository\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_ common\\verificationcode\\captchahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|solutionrelative:basis_ common\\verificationcode\\captchahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\net6 sqlsugar\u57FA\u7840\u6846\u67B6\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|solutionrelative:net6 sqlsugar\u57FA\u7840\u6846\u67B6\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2F1426-CE7F-45C3-A29E-BAF6DDCBE066}|Basis_IService\\Basis_IService.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_iservice\\ipostsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2F1426-CE7F-45C3-A29E-BAF6DDCBE066}|Basis_IService\\Basis_IService.csproj|solutionrelative:basis_iservice\\ipostsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_model\\chat\\dt_userconnections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|solutionrelative:basis_model\\chat\\dt_userconnections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\net6 sqlsugar\u57FA\u7840\u6846\u67B6\\controllers\\chatcontroller\\messgescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|solutionrelative:net6 sqlsugar\u57FA\u7840\u6846\u67B6\\controllers\\chatcontroller\\messgescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\net6 sqlsugar\u57FA\u7840\u6846\u67B6\\controllers\\chatcontroller\\friendshipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|solutionrelative:net6 sqlsugar\u57FA\u7840\u6846\u67B6\\controllers\\chatcontroller\\friendshipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\net6 sqlsugar\u57FA\u7840\u6846\u67B6\\controllers\\postscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|solutionrelative:net6 sqlsugar\u57FA\u7840\u6846\u67B6\\controllers\\postscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF1944E8-A286-4E92-B0D5-15A17F1622F5}|Basis_DTO\\Basis_DTO.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF1944E8-A286-4E92-B0D5-15A17F1622F5}|Basis_DTO\\Basis_DTO.csproj|solutionrelative:basis_dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BA16A0-1F9F-406B-9B2E-033740C7DB41}|Basis_Service\\Basis_Service.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_service\\charservice\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BA16A0-1F9F-406B-9B2E-033740C7DB41}|Basis_Service\\Basis_Service.csproj|solutionrelative:basis_service\\charservice\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2F1426-CE7F-45C3-A29E-BAF6DDCBE066}|Basis_IService\\Basis_IService.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_iservice\\chatiservice\\imessagesservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2F1426-CE7F-45C3-A29E-BAF6DDCBE066}|Basis_IService\\Basis_IService.csproj|solutionrelative:basis_iservice\\chatiservice\\imessagesservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2F1426-CE7F-45C3-A29E-BAF6DDCBE066}|Basis_IService\\Basis_IService.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_iservice\\chatiservice\\ifriendshipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2F1426-CE7F-45C3-A29E-BAF6DDCBE066}|Basis_IService\\Basis_IService.csproj|solutionrelative:basis_iservice\\chatiservice\\ifriendshipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2F1426-CE7F-45C3-A29E-BAF6DDCBE066}|Basis_IService\\Basis_IService.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_iservice\\chatiservice\\ichatroommembersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2F1426-CE7F-45C3-A29E-BAF6DDCBE066}|Basis_IService\\Basis_IService.csproj|solutionrelative:basis_iservice\\chatiservice\\ichatroommembersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_model\\chat\\dt_chatroommembers.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|solutionrelative:basis_model\\chat\\dt_chatroommembers.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_model\\forum\\dt_posts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|solutionrelative:basis_model\\forum\\dt_posts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\net6 sqlsugar\u57FA\u7840\u6846\u67B6\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|solutionrelative:net6 sqlsugar\u57FA\u7840\u6846\u67B6\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\net6 sqlsugar\u57FA\u7840\u6846\u67B6\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|solutionrelative:net6 sqlsugar\u57FA\u7840\u6846\u67B6\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF1944E8-A286-4E92-B0D5-15A17F1622F5}|Basis_DTO\\Basis_DTO.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_dto\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF1944E8-A286-4E92-B0D5-15A17F1622F5}|Basis_DTO\\Basis_DTO.csproj|solutionrelative:basis_dto\\userdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_model\\models\\janitors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|solutionrelative:basis_model\\models\\janitors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_model\\chat\\dt_friendship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|solutionrelative:basis_model\\chat\\dt_friendship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BA16A0-1F9F-406B-9B2E-033740C7DB41}|Basis_Service\\Basis_Service.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_service\\charservice\\friendshipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BA16A0-1F9F-406B-9B2E-033740C7DB41}|Basis_Service\\Basis_Service.csproj|solutionrelative:basis_service\\charservice\\friendshipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BA16A0-1F9F-406B-9B2E-033740C7DB41}|Basis_Service\\Basis_Service.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_service\\charservice\\messagesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BA16A0-1F9F-406B-9B2E-033740C7DB41}|Basis_Service\\Basis_Service.csproj|solutionrelative:basis_service\\charservice\\messagesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF1944E8-A286-4E92-B0D5-15A17F1622F5}|Basis_DTO\\Basis_DTO.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_dto\\messagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF1944E8-A286-4E92-B0D5-15A17F1622F5}|Basis_DTO\\Basis_DTO.csproj|solutionrelative:basis_dto\\messagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\net6 sqlsugar\u57FA\u7840\u6846\u67B6\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|solutionrelative:net6 sqlsugar\u57FA\u7840\u6846\u67B6\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_model\\chat\\dt_chatrooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|solutionrelative:basis_model\\chat\\dt_chatrooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_model\\chat\\dt_messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|solutionrelative:basis_model\\chat\\dt_messages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF1944E8-A286-4E92-B0D5-15A17F1622F5}|Basis_DTO\\Basis_DTO.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_dto\\firendmessagedto .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF1944E8-A286-4E92-B0D5-15A17F1622F5}|Basis_DTO\\Basis_DTO.csproj|solutionrelative:basis_dto\\firendmessagedto .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.4\\buildTransitive\\netcoreapp2.0\\Microsoft.Extensions.Configuration.Abstractions.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_ common\\basis_ common.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|solutionrelative:basis_ common\\basis_ common.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BA16A0-1F9F-406B-9B2E-033740C7DB41}|Basis_Service\\Basis_Service.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_service\\postsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9BA16A0-1F9F-406B-9B2E-033740C7DB41}|Basis_Service\\Basis_Service.csproj|solutionrelative:basis_service\\postsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_model\\basis_model.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8EA354D7-6848-49CA-B0C6-AB4B1C554025}|Basis_Model\\Basis_Model.csproj|solutionrelative:basis_model\\basis_model.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_ common\\webresponsecontent\\webresponsecontent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57D53A80-8DFE-4D09-9572-078420F46C03}|Basis_ Common\\Basis_ Common.csproj|solutionrelative:basis_ common\\webresponsecontent\\webresponsecontent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9BA16A0-1F9F-406B-9B2E-033740C7DB41}|Basis_Service\\Basis_Service.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\basis_service\\basis_service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D9BA16A0-1F9F-406B-9B2E-033740C7DB41}|Basis_Service\\Basis_Service.csproj|solutionrelative:basis_service\\basis_service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|e:\\\u9879\u76EE\\\u804A\u5929web\\chat\\\u540E\u7AEF\\chat_app\\net6 sqlsugar\u57FA\u7840\u6846\u67B6\\chat_app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9DC180FE-59FB-4905-856A-73CB8972BAD9}|NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj|solutionrelative:net6 sqlsugar\u57FA\u7840\u6846\u67B6\\chat_app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\HttpContextExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\HttpContextExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Models\\Dt_Role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Basis_Model\\Models\\Dt_Role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\RoleService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Basis_Service\\RoleService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_IService\\IRoleService .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Basis_IService\\IRoleService .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\RoleController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\RoleController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\DatabaseInitializer.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\DatabaseInitializer.cs",
+              "RelativeToolTip": "Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\DatabaseInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T12:30:58.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Program.cs",
+              "RelativeDocumentMoniker": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Program.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Program.cs",
+              "RelativeToolTip": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAIYAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T05:53:58.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PaginationDTO.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_DTO\\PaginationDTO.cs",
+              "RelativeDocumentMoniker": "Basis_DTO\\PaginationDTO.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_DTO\\PaginationDTO.cs",
+              "RelativeToolTip": "Basis_DTO\\PaginationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:31:19.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_IService\\IUserService.cs",
+              "RelativeDocumentMoniker": "Basis_IService\\IUserService.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_IService\\IUserService.cs",
+              "RelativeToolTip": "Basis_IService\\IUserService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAewBsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T06:36:06.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\UserService.cs",
+              "RelativeDocumentMoniker": "Basis_Service\\UserService.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\UserService.cs",
+              "RelativeToolTip": "Basis_Service\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T06:36:32.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatRoomMembersController.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\ChatController\\ChatRoomMembersController.cs",
+              "RelativeDocumentMoniker": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\ChatController\\ChatRoomMembersController.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\ChatController\\ChatRoomMembersController.cs",
+              "RelativeToolTip": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\ChatController\\ChatRoomMembersController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAA8wFgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T01:24:00.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "HttpContextExtensions.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\HttpContextExtensions.cs",
+              "RelativeDocumentMoniker": "Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\HttpContextExtensions.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\HttpContextExtensions.cs",
+              "RelativeToolTip": "Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\HttpContextExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T02:50:40.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dt_User.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Models\\Dt_User.cs",
+              "RelativeDocumentMoniker": "Basis_Model\\Models\\Dt_User.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Models\\Dt_User.cs",
+              "RelativeToolTip": "Basis_Model\\Models\\Dt_User.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T06:57:21.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\JwtHelper.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\JwtHelper.cs",
+              "RelativeToolTip": "Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\JwtHelper.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T08:55:40.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\BaseService\\BaseController.cs",
+              "RelativeDocumentMoniker": "Basis_ Common\\BaseService\\BaseController.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\BaseService\\BaseController.cs",
+              "RelativeToolTip": "Basis_ Common\\BaseService\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T00:41:42.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BaseService.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\BaseService\\BaseService.cs",
+              "RelativeDocumentMoniker": "Basis_ Common\\BaseService\\BaseService.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\BaseService\\BaseService.cs",
+              "RelativeToolTip": "Basis_ Common\\BaseService\\BaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T12:46:23.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\BasisRepository\\IRepository.cs",
+              "RelativeDocumentMoniker": "Basis_ Common\\BasisRepository\\IRepository.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\BasisRepository\\IRepository.cs",
+              "RelativeToolTip": "Basis_ Common\\BasisRepository\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T00:43:48.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ServiceCollectionExtensions.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\ServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\ServiceCollectionExtensions.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\ServiceCollectionExtensions.cs",
+              "RelativeToolTip": "Basis_ Common\\AutomaticallyCreateDatabasesAndTables\\ServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T12:33:38.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\BasisRepository\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "Basis_ Common\\BasisRepository\\BaseRepository.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\BasisRepository\\BaseRepository.cs",
+              "RelativeToolTip": "Basis_ Common\\BasisRepository\\BaseRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwE4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T01:43:48.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CaptchaHelper.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\VerificationCode\\CaptchaHelper.cs",
+              "RelativeDocumentMoniker": "Basis_ Common\\VerificationCode\\CaptchaHelper.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\VerificationCode\\CaptchaHelper.cs",
+              "RelativeToolTip": "Basis_ Common\\VerificationCode\\CaptchaHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T00:58:41.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Dt_Role.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Models\\Dt_Role.cs",
+              "RelativeDocumentMoniker": "Basis_Model\\Models\\Dt_Role.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Models\\Dt_Role.cs",
+              "RelativeToolTip": "Basis_Model\\Models\\Dt_Role.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T08:11:12.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\RoleService.cs",
+              "RelativeDocumentMoniker": "Basis_Service\\RoleService.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\RoleService.cs",
+              "RelativeToolTip": "Basis_Service\\RoleService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAMwDYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T08:34:53.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IRoleService .cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_IService\\IRoleService .cs",
+              "RelativeDocumentMoniker": "Basis_IService\\IRoleService .cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_IService\\IRoleService .cs",
+              "RelativeToolTip": "Basis_IService\\IRoleService .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T08:34:10.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IPostsService.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_IService\\IPostsService.cs",
+              "RelativeDocumentMoniker": "Basis_IService\\IPostsService.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_IService\\IPostsService.cs",
+              "RelativeToolTip": "Basis_IService\\IPostsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T12:56:37.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\UserController.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\UserController.cs",
+              "RelativeToolTip": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAMwDUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T06:51:55.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\RoleController.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAWwB0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T08:39:25.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Dt_UserConnections.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Chat\\Dt_UserConnections.cs",
+              "RelativeDocumentMoniker": "Basis_Model\\Chat\\Dt_UserConnections.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Chat\\Dt_UserConnections.cs",
+              "RelativeToolTip": "Basis_Model\\Chat\\Dt_UserConnections.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T08:52:31.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MessgesController.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\ChatController\\MessgesController.cs",
+              "RelativeDocumentMoniker": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\ChatController\\MessgesController.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\ChatController\\MessgesController.cs",
+              "RelativeToolTip": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\ChatController\\MessgesController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T07:15:35.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FriendshipController.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\ChatController\\FriendshipController.cs",
+              "RelativeDocumentMoniker": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\ChatController\\FriendshipController.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\ChatController\\FriendshipController.cs",
+              "RelativeToolTip": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\ChatController\\FriendshipController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T01:39:46.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PostsController.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\PostsController.cs",
+              "RelativeDocumentMoniker": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\PostsController.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\PostsController.cs",
+              "RelativeToolTip": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Controllers\\PostsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T13:03:56.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_DTO\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Basis_DTO\\LoginDto.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_DTO\\LoginDto.cs",
+              "RelativeToolTip": "Basis_DTO\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T08:25:23.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IFriendshipService.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_IService\\ChatIService\\IFriendshipService.cs",
+              "RelativeDocumentMoniker": "Basis_IService\\ChatIService\\IFriendshipService.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_IService\\ChatIService\\IFriendshipService.cs",
+              "RelativeToolTip": "Basis_IService\\ChatIService\\IFriendshipService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T01:36:14.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\CharService\\ChatHub.cs",
+              "RelativeDocumentMoniker": "Basis_Service\\CharService\\ChatHub.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\CharService\\ChatHub.cs",
+              "RelativeToolTip": "Basis_Service\\CharService\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T09:09:29.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IChatRoomMembersService.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_IService\\ChatIService\\IChatRoomMembersService.cs",
+              "RelativeDocumentMoniker": "Basis_IService\\ChatIService\\IChatRoomMembersService.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_IService\\ChatIService\\IChatRoomMembersService.cs",
+              "RelativeToolTip": "Basis_IService\\ChatIService\\IChatRoomMembersService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T00:50:58.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IMessagesService .cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_IService\\ChatIService\\IMessagesService .cs",
+              "RelativeDocumentMoniker": "Basis_IService\\ChatIService\\IMessagesService .cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_IService\\ChatIService\\IMessagesService .cs",
+              "RelativeToolTip": "Basis_IService\\ChatIService\\IMessagesService .cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T08:15:12.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Dt_Posts.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Forum\\Dt_Posts.cs",
+              "RelativeDocumentMoniker": "Basis_Model\\Forum\\Dt_Posts.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Forum\\Dt_Posts.cs",
+              "RelativeToolTip": "Basis_Model\\Forum\\Dt_Posts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T12:14:06.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Properties\\launchSettings.json",
+              "RelativeToolTip": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-16T01:41:30.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Dt_ChatRoomMembers.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Chat\\Dt_ChatRoomMembers.cs",
+              "RelativeDocumentMoniker": "Basis_Model\\Chat\\Dt_ChatRoomMembers.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Chat\\Dt_ChatRoomMembers.cs",
+              "RelativeToolTip": "Basis_Model\\Chat\\Dt_ChatRoomMembers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T03:10:26.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\appsettings.json",
+              "RelativeDocumentMoniker": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\appsettings.json",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\appsettings.json",
+              "RelativeToolTip": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-14T07:09:21.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserData.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_DTO\\UserData.cs",
+              "RelativeDocumentMoniker": "Basis_DTO\\UserData.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_DTO\\UserData.cs",
+              "RelativeToolTip": "Basis_DTO\\UserData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:12:43.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "janitors.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Models\\janitors.cs",
+              "RelativeDocumentMoniker": "Basis_Model\\Models\\janitors.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Models\\janitors.cs",
+              "RelativeToolTip": "Basis_Model\\Models\\janitors.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T09:23:12.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Dt_Friendship.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Chat\\Dt_Friendship.cs",
+              "RelativeDocumentMoniker": "Basis_Model\\Chat\\Dt_Friendship.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Chat\\Dt_Friendship.cs",
+              "RelativeToolTip": "Basis_Model\\Chat\\Dt_Friendship.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T08:38:18.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FriendshipService.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\CharService\\FriendshipService.cs",
+              "RelativeDocumentMoniker": "Basis_Service\\CharService\\FriendshipService.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\CharService\\FriendshipService.cs",
+              "RelativeToolTip": "Basis_Service\\CharService\\FriendshipService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAIwCIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T01:37:31.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MessagesService.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\CharService\\MessagesService.cs",
+              "RelativeDocumentMoniker": "Basis_Service\\CharService\\MessagesService.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\CharService\\MessagesService.cs",
+              "RelativeToolTip": "Basis_Service\\CharService\\MessagesService.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAQwBwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T08:15:23.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MessageDTO.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_DTO\\MessageDTO.cs",
+              "RelativeDocumentMoniker": "Basis_DTO\\MessageDTO.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_DTO\\MessageDTO.cs",
+              "RelativeToolTip": "Basis_DTO\\MessageDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T01:50:11.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\appsettings.Development.json",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\appsettings.Development.json",
+              "RelativeToolTip": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-16T03:36:04.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Dt_ChatRooms.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Chat\\Dt_ChatRooms.cs",
+              "RelativeDocumentMoniker": "Basis_Model\\Chat\\Dt_ChatRooms.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Chat\\Dt_ChatRooms.cs",
+              "RelativeToolTip": "Basis_Model\\Chat\\Dt_ChatRooms.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T07:02:52.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Dt_Messages.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Chat\\Dt_Messages.cs",
+              "RelativeDocumentMoniker": "Basis_Model\\Chat\\Dt_Messages.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Chat\\Dt_Messages.cs",
+              "RelativeToolTip": "Basis_Model\\Chat\\Dt_Messages.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T08:51:15.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FirendMessageDTO .cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_DTO\\FirendMessageDTO .cs",
+              "RelativeDocumentMoniker": "Basis_DTO\\FirendMessageDTO .cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_DTO\\FirendMessageDTO .cs",
+              "RelativeToolTip": "Basis_DTO\\FirendMessageDTO .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T08:24:45.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Microsoft.Extensions.Configuration.Abstractions.targets",
+              "DocumentMoniker": "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.4\\buildTransitive\\netcoreapp2.0\\Microsoft.Extensions.Configuration.Abstractions.targets",
+              "ToolTip": "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.4\\buildTransitive\\netcoreapp2.0\\Microsoft.Extensions.Configuration.Abstractions.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-04-28T06:56:54.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Basis_ Common.csproj",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\Basis_ Common.csproj",
+              "RelativeDocumentMoniker": "Basis_ Common\\Basis_ Common.csproj",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\Basis_ Common.csproj",
+              "RelativeToolTip": "Basis_ Common\\Basis_ Common.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-23T08:17:07.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "PostsService.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\PostsService.cs",
+              "RelativeDocumentMoniker": "Basis_Service\\PostsService.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\PostsService.cs",
+              "RelativeToolTip": "Basis_Service\\PostsService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T12:57:37.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Basis_Model.csproj",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Basis_Model.csproj",
+              "RelativeDocumentMoniker": "Basis_Model\\Basis_Model.csproj",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Model\\Basis_Model.csproj",
+              "RelativeToolTip": "Basis_Model\\Basis_Model.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-21T00:45:43.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "WebResponseContent.cs",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\WebResponseContent\\WebResponseContent.cs",
+              "RelativeDocumentMoniker": "Basis_ Common\\WebResponseContent\\WebResponseContent.cs",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_ Common\\WebResponseContent\\WebResponseContent.cs",
+              "RelativeToolTip": "Basis_ Common\\WebResponseContent\\WebResponseContent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T07:02:15.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Basis_Service.csproj",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\Basis_Service.csproj",
+              "RelativeDocumentMoniker": "Basis_Service\\Basis_Service.csproj",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\Basis_Service\\Basis_Service.csproj",
+              "RelativeToolTip": "Basis_Service\\Basis_Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-14T07:12:30.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Chat_App.csproj",
+              "DocumentMoniker": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj",
+              "RelativeDocumentMoniker": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj",
+              "ToolTip": "E:\\\u9879\u76EE\\\u804A\u5929web\\Chat\\\u540E\u7AEF\\Chat_APP\\NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj",
+              "RelativeToolTip": "NET6 Sqlsugar\u57FA\u7840\u6846\u67B6\\Chat_App.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-14T06:16:46.682Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
